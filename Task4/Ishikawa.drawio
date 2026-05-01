@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="qyjAJg_p1-VhCqSOIeyc">
+    <mxGraphModel dx="2982" dy="1773" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="5rNLmyik-vKgb_umo532-3" edge="1" parent="1" source="5rNLmyik-vKgb_umo532-4" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="360" as="sourcePoint" />
+            <mxPoint x="1180" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-4" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0;dx=30;notch=30;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="240" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="880" y="670" as="sourcePoint" />
+            <mxPoint x="1050" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="670" as="sourcePoint" />
+            <mxPoint x="670" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="890" y="70" as="sourcePoint" />
+            <mxPoint x="1050" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="510" y="70" as="sourcePoint" />
+            <mxPoint x="670" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Бизнес-процессы не формализованы (запись, отмена, перенос, оплата)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="310" x="680" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Нет единого источника истины&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="785" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Параллельное ведение старых и новых процессов&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="340" x="642.5" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет регламентов на обработку ошибок и инцидентов" vertex="1">
+          <mxGeometry height="30" width="320" x="620" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Низкое качество данных (дубликаты, неполные записи, разные форматы)" vertex="1">
+          <mxGeometry height="40" width="260" x="750" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Отсутствие единой схемы данных" vertex="1">
+          <mxGeometry height="40" width="210" x="770" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Отсутствует логирование, историчность и понимание происхождения данных&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="250" x="700" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ошибки при ручной валидации и переносе данных" vertex="1">
+          <mxGeometry height="40" width="210" x="420" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сопротивление изменениям (“раньше было проще”)" vertex="1">
+          <mxGeometry height="40" width="180" x="420" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Часть логики существует только в Excel-файлах и “в голове”" vertex="1">
+          <mxGeometry height="40" width="190" x="375" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Знание бизнес-логики распределено между сотрудниками (ресепшен, бухгалтерия, склад)" vertex="1">
+          <mxGeometry height="70" width="180" x="360" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Интеграции с 1С (файловый режим, ограничения форматов)" vertex="1">
+          <mxGeometry height="30" width="240" x="405" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ограничения локальных мощностей серверов и накопителей" vertex="1">
+          <mxGeometry height="30" width="240" x="380" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Отсутствие опыта у команды в создании сервисной архитектуры и механизмов развертывания" vertex="1">
+          <mxGeometry height="50" width="325" x="277.5" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-27" parent="1" style="triangle;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="310" width="280" x="1180" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;" value="&lt;span style=&quot;text-align: left;&quot;&gt;Снижение производительности&lt;/span&gt;&lt;br style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&amp;nbsp;и доступности системы в процессе миграции&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;и после&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="220" x="1180" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Персонал&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="105" x="390" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Данные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="785" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Технологии&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="360" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Процессы&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="750" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;Нет валидации&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="35" width="190" x="760" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-36" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Нет аудита&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;действий&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="225" x="700" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-38" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Нет автоматизации&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="850" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет шифрования данных" vertex="1">
+          <mxGeometry height="30" width="160" x="350" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет RBAC/ABAC, доступ сразу ко всем файлам" vertex="1">
+          <mxGeometry height="30" width="230" x="310" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="5rNLmyik-vKgb_umo532-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Один физический сервер, риск потери данных" vertex="1">
+          <mxGeometry height="30" width="270" x="305" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="9gpmjyHKtmDKT8zeTWWi-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=0;glass=0;shadow=1;perimeterSpacing=1;gradientColor=none;horizontal=1;autosizeText=0;fontSize=14;spacing=10;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Состояние As-Is&lt;/span&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Монолитный, файлово-ориентированный ландшафт:&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;Excel, PDF/JPG на общем диске&lt;/li&gt;&lt;li&gt;1С в файловом режиме&lt;/li&gt;&lt;li&gt;Exchange, AD, локальный сервер&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div&gt;Нет:&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;централизованных API,&lt;/li&gt;&lt;li&gt;контроля потоков данных,&lt;/li&gt;&lt;li&gt;разграничения доступа на уровне данных,&lt;/li&gt;&lt;li&gt;аудита и мониторинга действий пользователей.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div&gt;Все операции выполняются вручную, с высокой долей человеческого фактора.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="460" x="120" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="9gpmjyHKtmDKT8zeTWWi-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=0;glass=0;shadow=1;perimeterSpacing=1;gradientColor=none;horizontal=1;autosizeText=0;fontSize=14;spacing=10;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Состояние To-Be&lt;/span&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Переход к сервисной архитектуре:&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;div&gt;порталы пациента и ресепшена&lt;/div&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;backend-сервисы&lt;/span&gt;&lt;br&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;API-интеграции&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;базы данных вместо Excel&lt;br&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;аналитический слой&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Ключевой риск миграции:&lt;/b&gt; миграция затрагивает не только технологии, но и данные, процессы и людей, что создаёт узкие места сразу в нескольких плоскостях бизнес-процессов&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="460" x="1010" y="740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
